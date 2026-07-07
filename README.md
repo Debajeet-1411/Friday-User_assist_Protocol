@@ -70,4 +70,5 @@ To add new capabilities, define a new async function using the `@function_tool` 
 ## Licensing
 This project is open-sourced under the MIT License. 
 Infrastructure and real-time networking powered by [LiveKit](https://livekit.io/).
-Original project architecture by the community author.
+Original project architecture by yours Truly- Debajeet.
+feel free to clone, test, use and contribute for any bug findings or feature suggestions.

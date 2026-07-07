@@ -10,6 +10,10 @@ Friday is an advanced, multimodal Voice AI Assistant designed to automate PC tas
 - **MCP Client**: Connects to Model Context Protocol (MCP) servers to leverage external integrations.
 - **Modern Web UI**: Comes with a Next.js frontend built on LiveKit Components for an immersive user interface.
 
+## Video Demo
+
+https://github.com/user-attachments/assets/9f33a7fc-0b26-4fac-a3ea-4e49aca1f275
+
 ## Prerequisites
 - Python 3.10+
 - Node.js & `pnpm`
